@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Hardhat build artifacts
+artifacts/
+cache/
+coverage/
+typechain/
+
+# OS / Editor garbage
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Docker temporary files
+*.tgz
+
+# Windows system files
+Thumbs.db

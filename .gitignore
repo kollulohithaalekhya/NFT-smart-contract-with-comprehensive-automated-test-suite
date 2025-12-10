@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Hardhat / build
+artifacts/
+cache/
+coverage/
+typechain/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Docker
+*.tgz
+
+# Windows
+Thumbs.db
